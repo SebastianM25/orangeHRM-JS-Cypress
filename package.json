@@ -1,0 +1,14 @@
+{
+  "name": "orangehrm-js-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cypress JS tests for OrangeHRM",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0",
+    "dotenv": "latest"
+  }
+}
